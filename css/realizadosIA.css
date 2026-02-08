@@ -1,0 +1,195 @@
+/* Impede rolagem lateral no body e html */
+html, body {
+  margin: 0;
+  padding: 0;
+  overflow-x: hidden;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+/* Contêiner flex principal para alinhar os blocos lado a lado */
+.blocos-flex {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+/* Bloco da esquerda */
+.containerkl {
+  overflow-x: hidden;
+  max-width: 100%;
+  box-sizing: border-box;
+  background: rgb(0, 0, 0);
+  border-radius: 0px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  height: 130px;
+  width: 50%;
+  display: flex;
+  flex-direction: column;
+  margin-left: 2px;
+}
+
+/* Responsividade */
+@media (max-width: 900px) {
+  .containerkl {
+    width: 100%;
+  }
+
+  .histBackground {
+    width: 100%;
+    margin: 0;
+    position: static;
+    height: auto;
+  }
+}
+
+/* Estrutura da tabela */
+.menukl {
+  display: flex;
+  justify-content: space-between;
+  width: 100%;
+  height: 20px;
+  font-weight: bold;
+  color: #2c3e50;
+}
+
+.menukl div {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  flex: 1;
+  font-size: 0.9rem;
+}
+
+.menukl div:last-child {
+  border-right: none;
+}
+
+.menukl .labelkl {
+  font-size: 0.8rem;
+  color: #888;
+  margin-left: -50px;
+}
+
+.scroll-areakl {
+  overflow-y: auto;
+  flex: 1;
+}
+
+ul.name-listkl {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+ul.name-listkl li {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0.2rem 1rem;
+  margin-bottom: 0.1rem;
+  background: #1b1b1b;
+  border-radius: 6px;
+  font-weight: bold;
+  color: #b3b3b3;
+  transition: background 0.3s;
+  font-size: 0.75rem;
+}
+
+ul.name-listkl li:hover {
+  background: #d0d7de;
+}
+
+.codekl {
+  color: #888;
+  margin-right: 10px;
+  min-width: 50px;
+}
+
+.percentkl {
+  color: #2980b9;
+  font-weight: bold;
+  margin-left: 15px;
+  min-width: 60px;
+  text-align: right;
+}
+
+.amountkl {
+  color: #27ae60;
+  font-weight: bold;
+  margin-left: 20px;
+  min-width: 80px;
+  text-align: right;
+}
+
+/* Animação */
+@keyframes flashGreen {
+  0% { background-color: #2ecc71; }
+  100% { background-color: #1b1b1b; }
+}
+
+li.updatedkl {
+  animation: flashGreen 0.5s ease;
+}
+
+/* Bloco da direita - Histórico */
+.histBackground {
+  display: flex;
+  flex-direction: column;
+  background: rgb(0, 0, 0);;
+  border-radius: 2px;
+  width: 49%;
+  height: 130px;
+  box-sizing: border-box;
+  padding: 5px;
+  position: static;
+  margin: 0;
+  
+ 
+}
+
+.menuHistory {
+  display: flex;
+  justify-content: space-between;
+  
+  width: 100%;
+  height: 20px;
+  font-weight: bold;
+  color:rgb(81, 82, 83);
+  margin-top: -5px;
+  padding: 2px;
+}
+
+.history {
+  flex: 1;
+  overflow-y: auto;
+  color: #d1d4dc;
+  font-family: monospace;
+  font-size: 14px;
+  border-radius: 8px;
+  background-color: #1b1b1b;
+}
+
+/* Ocultar histórico em telas muito pequenas */
+@media (max-width: 800px) {
+  .histBackground {
+    width: 100%;
+  }
+}
+
+/* Scrollbar customizado */
+#history::-webkit-scrollbar {
+  width: 8px;
+}
+
+#history::-webkit-scrollbar-thumb {
+  background: #444;
+  border-radius: 4px;
+}
+
+#history::-webkit-scrollbar-track {
+  background: #1a1a1a;
+}

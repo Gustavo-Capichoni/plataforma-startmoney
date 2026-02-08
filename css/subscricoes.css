@@ -1,0 +1,26 @@
+    .timer {
+      font-size: 1rem;
+      font-weight: bold;
+      color: #ff3333;
+    }
+    .historico {
+      background-color: #0f1422;
+      padding: 20px;
+      margin-top: 30px;
+      color: #00fce7;
+      border-radius: 10px;
+    }
+    .historico h2 {
+      text-align: center;
+      margin-bottom: 20px;
+    }
+    .historico table {
+      width: 100%;
+      border-collapse: collapse;
+      color: #00fce7;
+    }
+    .historico th, .historico td {
+      padding: 10px;
+      text-align: center;
+      border: #00fce7 2px;
+    }

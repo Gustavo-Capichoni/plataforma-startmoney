@@ -1,0 +1,164 @@
+    html, body {
+      height: 100%;
+      margin: 0;
+      font-family: 'Poppins', sans-serif;
+      background-color: #0d0d0d;
+      color: #f0f0f0;
+    }
+
+    .content {
+      
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 30px 20px;
+    }
+.trader-card.rover {
+  border: 2px solid #00fce7;
+  background-color: #061525;
+  box-shadow: 0 0 10px #00fce7;
+  transition: all 0.3s ease;
+}
+
+
+    h1, h2 {
+      color: #00fce7;
+      margin-bottom: 20px;
+    }
+
+    .filter-section {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px 20px;
+      margin-bottom: 30px;
+      align-items: center;
+      background-color: #1a1a1a;
+      padding: 15px;
+      border-radius: 8px;
+    }
+
+    .filter-section label {
+      font-weight: 600;
+    }
+
+    input, select {
+      padding: 8px;
+      border-radius: 4px;
+      border: none;
+      outline: none;
+      background-color: #2a2a2a;
+      color: #fff;
+    }
+
+    /* Cada seção de traders */
+    .trader-section {
+      margin-bottom: 50px;
+    }
+
+    /* Container horizontal com scroll */
+    .traders-container {
+      display: flex;
+      gap: 20px;
+      overflow-x: auto;
+      padding-bottom: 10px;
+      scroll-behavior: smooth;
+      -webkit-overflow-scrolling: touch;
+      scrollbar-width: none; /* Firefox */
+    }
+    .traders-container::-webkit-scrollbar {
+      display: none; /* Chrome, Safari e Edge */
+    }
+
+    .trader-card {
+      background: #1c1c1c;
+      border-radius: 10px;
+      padding: 15px;
+      width: 240px;
+      flex-shrink: 0;
+      box-shadow: 0 0 10px #000;
+      transition: transform 0.2s ease, box-shadow 0.2s ease;
+    }
+
+    .trader-card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 0 15px #00fce799;
+    }
+
+    .avatar {
+      width: 100%;
+      height: 120px;
+      object-fit: cover;
+      border-radius: 6px;
+      margin-bottom: 10px;
+    }
+
+    .trader-card h3 {
+      font-size: 1.1rem;
+      margin-bottom: 6px;
+      color: #fff;
+    }
+
+    .trader-card small {
+      color: #888;
+      font-size: 0.8rem;
+    }
+
+    .stat {
+      font-size: 0.85rem;
+      margin: 4px 0;
+      color: #ccc;
+    }
+
+    .btn-group {
+      margin-top: 12px;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+
+    .btn {
+      padding: 10px;
+      border: none;
+      border-radius: 6px;
+      background: #00fce7;
+      color: #000;
+      font-weight: 600;
+      cursor: pointer;
+      transition: background 0.3s ease;
+    }
+
+    .btn:hover {
+      background: #00cabb;
+    }
+
+    .btn.ativo {
+      background: #087eff;
+      color: white;
+    }
+
+    footer {
+      height: 50px;
+      background-color: #1e1e1e;
+      box-shadow: 0 -2px 5px rgba(0,0,0,0.7);
+      color: #888c9b;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      font-size: 0.9rem;
+      user-select: none;
+    }
+
+    @media (max-width: 768px) {
+      .trader-card {
+        width: 200px;
+      }
+
+      .filter-section {
+        flex-direction: column;
+        align-items: flex-start;
+      }
+
+      .btn-group {
+        flex-direction: row;
+        justify-content: space-between;
+      }
+    }

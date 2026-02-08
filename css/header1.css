@@ -1,0 +1,223 @@
+/* header1.css */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* BASE */
+body, html {
+  height: 100%;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: linear-gradient(135deg, rgb(10, 10, 10), #020202);
+  color: #f0f0f0;
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+
+/* HEADER */
+header {
+  
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 40px;
+  background-color: rgb(15, 15, 15);
+  box-shadow: 0 2px 10px rgba(17, 0, 255, 0.3);
+}
+
+.logo {
+  font-weight: 700;
+  font-size: 1.5rem;
+  color: #0003c2;
+  text-shadow: 0 0 8px #291aff99;
+  margin-left: 20px;
+  
+}
+
+/* HEADER NAV */
+.header-nav {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.user-id {
+  color: #ffffffcc;
+  font-weight: 600;
+}
+
+.user-saldo {
+  color: #d4af37;
+  font-weight: 600;
+}
+
+/* BOTÕES */
+nav button,
+.btn-saque {
+  background: none;
+  border: 2px solid #4e4d4e;
+  color: #ffffff;
+  padding: 8px 20px;
+  border-radius: 6px;
+  font-weight: 600;
+  cursor: pointer;
+  font-size: 1rem;
+  margin-top: 10px;
+  margin-left: 15px;
+  box-shadow: 0 0 6px #36353655;
+  transition: all 0.3s ease;
+}
+
+nav button:hover,
+.btn-saque:hover {
+  background: #292929;
+  color: #fff;
+}
+
+/* MENU ÍCONE */
+.menu-icon {
+  background: rgba(245, 222, 179, 0);
+  border: none;
+  cursor: pointer;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-around;
+  height: 25px;
+  padding: 0;
+  transition: background 0.3s;
+}
+
+.menu-icon span {
+  width: 25px;
+  height: 3px;
+  background: #5a5959;
+  border-radius: 2px;
+  transition: all 0.3s ease;
+  
+}
+
+
+
+.menu-icon:hover span {
+  background: #fff;
+}
+
+/* MODAL DO MENU */
+.menu-modal {
+  position: absolute;
+  top: 70px;
+  right: 30px;
+  background-color: #1a1a1a;
+  border: 1px solid #333;
+  border-radius: 8px;
+  box-shadow: 0 0 10px #00000088;
+  padding: 10px 0;
+  display: none;
+  z-index: 1000;
+  width: 180px;
+}
+
+.menu-modal.active {
+  display: block;
+}
+
+.menu-modal ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.menu-modal li {
+  padding: 10px 20px;
+  border-bottom: 1px solid #333;
+}
+
+.menu-modal li:last-child {
+  border-bottom: none;
+}
+
+.menu-modal a {
+  color: #fff;
+  text-decoration: none;
+  font-weight: 500;
+  display: block;
+  transition: background 0.3s;
+}
+
+.menu-modal a:hover {
+  background-color: #292929;
+}
+
+/* RESPONSIVO */
+@media (max-width: 768px) {
+  header {
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 15px 20px;
+    gap: 10px;
+  }
+
+  .logo {
+    font-size: 1.2rem;
+    text-align: center;
+    width: 100%;
+  }
+
+  nav {
+    width: 100%;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    justify-content: center;
+  }
+
+  nav button {
+    flex: 1 1 auto;
+    padding: 10px;
+    font-size: 0.9rem;
+    margin: 0;
+  }
+}
+
+@media (max-width: 480px) {
+  nav {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  nav button {
+    width: 100%;
+    font-size: 0.85rem;
+  }
+
+  header {
+    padding: 10px 15px;
+  }
+
+  .logo {
+    font-size: 1rem;
+  }
+}
+.vip-badge {
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+  display: inline-block;
+  margin: 10px 0;
+  padding: 6px 12px;
+  background: linear-gradient(to right, #00c6ff, #0072ff);
+  border-radius: 20px;
+  color: #fff;
+  font-weight: bold;
+  text-align: center;
+  text-decoration: none;
+  box-shadow: 0 0 10px rgb(238, 238, 243);
+  transition: all 0.3s ease;
+}
+
+.vip-badge:hover {
+  background: linear-gradient(to right, #0072ff, #00c6ff); /* Inverte as cores do degradê */
+  transform: scale(1.05); /* Dá um pequeno zoom */
+  box-shadow: 0 0 15px #00c6ff;
+}

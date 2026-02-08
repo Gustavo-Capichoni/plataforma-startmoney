@@ -1,0 +1,362 @@
+* {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body, html {
+      height: 100%;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background: linear-gradient(135deg, #1a0000, #000d80);
+      color: #f0f0f0;
+      display: flex;
+      flex-direction: column;
+      min-height: 100vh;
+    }
+
+     header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 15px 40px;
+      background-color: rgb(15, 15, 15);
+      box-shadow: 0 2px 10px rgba(17, 0, 255, 0.3);
+    }
+
+    .logo {
+      font-weight: 700;
+      font-size: 1.5rem;
+      color: #0300a3;
+      text-shadow: 0 0 8px #311aff99;
+    }
+
+    nav button {
+      background: none;
+      border: 2px solid #441aff;
+      color: #1e1aff;
+      padding: 8px 20px;
+      margin-left: 15px;
+      border-radius: 6px;
+      font-weight: 600;
+      cursor: pointer;
+      transition: 0.3s;
+      font-size: 1rem;
+      box-shadow: 0 0 6px #311aff55;
+    }
+
+    nav button:hover {
+      background-color: #311aff;
+      color: white;
+    }
+
+    main {
+      flex-grow: 1;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      padding: 20px;
+      
+    }
+
+    .container {
+      background: #1e1e1e;
+      border-radius: 12px;
+      padding: 40px 60px;
+      max-width: 400px;
+      width: 100%;
+      box-shadow: 0 8px 20px rgba(38, 0, 255, 0.3);
+      text-align: center;
+      border: 1px solid #d4af37;
+    }
+
+    h1, h2 {
+      color: #1e1aff;
+      margin-bottom: 20px;
+      text-shadow: 0 0 6px #1a1eff66;
+    }
+
+    p {
+      font-size: 1.1rem;
+      color: #e2e2e2;
+    }
+
+    .modal {
+      position: fixed;
+      top: 0; left: 0; right: 0; bottom: 0;
+      background: rgba(0, 0, 0, 0.85);
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      z-index: 9999;
+      opacity: 0;
+      pointer-events: none;
+      transition: 0.3s;
+    }
+
+    .modal.active {
+      opacity: 1;
+      pointer-events: all;
+    }
+
+    .modal-content {
+      background: #1a1a1a;
+      padding: 30px 40px;
+      border-radius: 12px;
+      width: 320px;
+      color: #eee;
+      position: relative;
+      box-shadow: 0 0 15px #291aff66;
+      border: 1px solid #d4af37;
+    }
+
+    .modal-content label {
+      display: block;
+      margin-bottom: 6px;
+      font-weight: 600;
+    }
+
+    .modal-content input {
+      width: 100%;
+      padding: 10px 12px;
+      margin-bottom: 20px;
+      border-radius: 6px;
+      border: none;
+      font-size: 1rem;
+      background-color: #2a2a2a;
+      color: #fff;
+      border: 1px solid #555;
+      transition: 0.3s;
+    }
+
+    .modal-content input:focus {
+      border-color: #1e1aff;
+      outline: none;
+      box-shadow: 0 0 6px #1a1eff66;
+    }
+
+    .modal-content button.submit-btn {
+      background-color: #311aff;
+      border: none;
+      padding: 12px;
+      width: 100%;
+      border-radius: 8px;
+      font-weight: 700;
+      font-size: 1rem;
+      cursor: pointer;
+      color: white;
+      transition: 0.3s;
+      box-shadow: 0 0 10px #1a1eff88;
+    }
+
+    .modal-content button.submit-btn:hover {
+      background-color: #0400e6;
+    }
+
+    .close-btn {
+      position: absolute;
+      top: 10px;
+      right: 14px;
+      background: none;
+      border: none;
+      font-size: 1.5rem;
+      color: #d4af37;
+      cursor: pointer;
+      transition: 0.2s;
+    }
+
+    .close-btn:hover {
+      color: white;
+    }
+
+    .mensagem {
+  margin: 20px auto;
+  padding: 15px;
+  max-width: 500px;
+  border-radius: 6px;
+  text-align: center;
+  font-weight: bold;
+}
+
+.mensagem.erro {
+  background-color: #ffdddd;
+  color: rgb(26, 0, 170);
+  border: 1px solid rgb(17, 0, 170);
+}
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Segoe UI', sans-serif;
+      color: #eee;
+      background: #0b0c10;
+    }
+
+    a {
+      text-decoration: none;
+    }
+
+    .container12 {
+      width: 90%;
+      max-width: 1200px;
+      margin: auto;
+    }
+
+    .topo12 {
+      background: linear-gradient(to right, #ff1a1a, #d60000);
+      color: white;
+      text-align: center;
+      padding: 60px 20px;
+    }
+
+    .topo12 h1 {
+      font-size: 2.5rem;
+      letter-spacing: 3px;
+    }
+
+    .topo12 h1 span {
+      font-weight: 900;
+    }
+
+    .topo12 p {
+      margin: 20px 0;
+      font-size: 1.1rem;
+    }
+
+    .btn-principal12 {
+      background: #fff;
+      color: #d60000;
+      padding: 12px 24px;
+      font-weight: bold;
+      border-radius: 8px;
+      transition: 0.3s;
+    }
+
+    .btn-principal12:hover {
+      background: #f2f2f2;
+    }
+
+    .trust12 {
+      background: #1f1f1f;
+      padding: 30px 0;
+      text-align: center;
+      font-size: 1.1rem;
+      color: #ccc;
+    }
+
+    .ativos12 {
+      padding: 40px 0;
+      background: #131313;
+      text-align: center;
+    }
+
+    .ativos12 h2 {
+      margin-bottom: 30px;
+      font-size: 2rem;
+    }
+
+    .ativos-grid12 {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 20px;
+      justify-content: center;
+    }
+
+    .ativo-card12 {
+      background: #1c1c1c;
+      padding: 20px;
+      border-radius: 10px;
+      width: 200px;
+      text-align: center;
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+      cursor: pointer;
+    }
+
+    .ativo-card12:hover {
+      transform: translateY(-6px);
+      box-shadow: 0 0 15px rgba(255, 26, 26, 0.5);
+      background: #2a2a2a;
+    }
+
+    .ativo-card12 h3 {
+      font-size: 1.1rem;
+      margin-bottom: 10px;
+    }
+
+    .ativo-card12 span {
+      display: block;
+      margin-top: 5px;
+      font-weight: bold;
+    }
+
+    .positivo12 span {
+      color: #00cc66;
+    }
+
+    .negativo12 span {
+      color: #ff3333;
+    }
+
+    .btn-secundario12 {
+      display: inline-block;
+      margin-top: 30px;
+      padding: 12px 24px;
+      border: 2px solid #ff1a1a;
+      color: #ff1a1a;
+      border-radius: 8px;
+      font-weight: bold;
+      transition: 0.3s;
+    }
+
+    .btn-secundario12:hover {
+      background: #ff1a1a;
+      color: white;
+    }
+
+    .produtos12 {
+      background: #0e0e0e;
+      padding: 40px 0;
+      text-align: center;
+    }
+
+    .produtos12 h2 {
+      font-size: 1.8rem;
+      margin-bottom: 30px;
+    }
+
+    .produtos-grid12 {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 20px;
+    }
+
+    .produto12 {
+      background: #1b1b1b;
+      padding: 20px;
+      border-radius: 10px;
+      color: #eee;
+      font-weight: bold;
+    }
+
+    .produto12 a {
+      display: block;
+      margin-top: 10px;
+      color: #ff1a1a;
+      font-weight: normal;
+    }
+
+    .produto12 a:hover {
+      text-decoration: underline;
+    }
+
+    .rodape12 {
+      background: #121212;
+      text-align: center;
+      padding: 20px;
+      font-size: 0.9rem;
+      color: #777;
+     
+    }
